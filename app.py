@@ -40,8 +40,9 @@ def in_tiep():
     if lenh["so_trang"] > giay_con:
         return -1
 
+    hang_doi.pop(0)
+    giay_con -= lenh["so_trang"]
     return lenh["so_trang"] * GIA_TRANG
-
 
 if __name__ == "__main__":
     print("Hàng đợi in phòng máy")
