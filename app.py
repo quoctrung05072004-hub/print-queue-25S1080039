@@ -23,7 +23,8 @@ def gui_lenh_in(ma_sv, so_trang):
 def xem_hang_doi():
     tong_trang = 0
 
-    for lenh in hang_doi:
+    for stt, lenh in enumerate(hang_doi, start=1):
+        print(f"{stt}. Mã SV: {lenh['ma_sv']}, Số trang: {lenh['so_trang']}")
         tong_trang += lenh["so_trang"]
 
     return tong_trang
